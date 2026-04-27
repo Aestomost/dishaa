@@ -59,7 +59,7 @@ export default async function GoldPage() {
           <Badge variant="muted">USD / oz</Badge>
         </div>
         <TrendChart
-          data={series}
+          data={gold.spark}
           positive
           yLabel="USD/oz"
         />
