@@ -101,7 +101,7 @@ export function runDishaEngine(inputs: EngineInputs): DirectionVerdict {
   // ── 5. Cross-asset agreement (meta signal) ───────────────────────
   // When equity, crypto and gold-as-risk-off agree, confidence boost.
   const directions = signals.map((s) => signCode(s.direction));
-  const agreeScore = directions.reduce((a, b) => a + b, 0);
+  const agreeScore = directions.reduce((a: number, b: number) => a + b, 0);
   signals.push({
     id: 'agreement',
     label: 'Cross-asset agreement',
